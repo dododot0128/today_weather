@@ -1,0 +1,31 @@
+:root {
+  --bg-gradient: linear-gradient(155deg, #0f172a 0%, #1e3a5f 48%, #2563eb 100%);
+  --card-bg: rgba(255, 255, 255, 0.12);
+  --card-border: rgba(255, 255, 255, 0.2);
+  --card-today-bg: rgba(255, 255, 255, 0.22);
+  --card-today-border: rgba(147, 197, 253, 0.75);
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+  --accent-warm: #fbbf24;
+  --accent-cool: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100vh;
+  padding: 28px 16px 48px;
+}
